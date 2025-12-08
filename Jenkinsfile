@@ -39,6 +39,10 @@ pipeline {
                 sh """
                 echo "Iniciando escaneo Nuclei sobre http://localhost:8081 ..."
                 nuclei -u http://localhost:8081 -severity medium,high,critical -silent || true
+
+		echo "Escaneo focalizado sobre search-debug.php (XSS de prueba) ..."
+                nuclei -u "http://localhost:8081/wp-content/themes/cicd-theme/search-debug.php?term={{nuclei}}" \
+                       -tags xss -silent || true
                 """
             }
         }
