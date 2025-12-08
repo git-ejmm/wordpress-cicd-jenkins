@@ -42,7 +42,7 @@ pipeline {
 
 		echo "Escaneo focalizado sobre search-debug.php (XSS de prueba) ..."
                 nuclei -u "http://localhost:8081/wp-content/themes/cicd-theme/search-debug.php?term={{nuclei}}" \
-                       -tags xss -silent || true
+                       -tags xss || true
                 """
             }
         }
