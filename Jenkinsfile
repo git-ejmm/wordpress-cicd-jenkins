@@ -34,6 +34,15 @@ pipeline {
             }
         }
 
+        stage('Security scan') {
+            steps {
+                sh """
+                echo "Iniciando escaneo Nuclei sobre http://localhost:8081 ..."
+                nuclei -u http://localhost:8081 -severity medium,high,critical -silent || true
+                """
+            }
+        }
+
         stage('Deploy') {
             steps {
                 sh """
@@ -50,3 +59,4 @@ pipeline {
         }
     }
 }
+
