@@ -1,0 +1,14 @@
+{
+    "name": "git-ejmm/cicd-theme",
+    "description": "Tema WordPress para laboratorio CI/CD con análisis estático",
+    "type": "project",
+    "authors": [
+        {
+            "name": "git-ejmm",
+            "email": "jeremiasmartinez040@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "phpstan/phpstan": "^2.1"
+    }
+}

@@ -15,6 +15,16 @@ pipeline {
             }
         }
 
+        stage('Static analysis') {
+            steps {
+                sh """
+                cd wp-content/themes/cicd-theme
+                composer install --no-interaction
+                ./vendor/bin/phpstan analyse . || true
+                """
+            }
+        }
+
         stage('Build image') {
             steps {
                 sh """
@@ -42,11 +52,10 @@ pipeline {
 
                 echo "Escaneo especifico XSS en search-debug.php (plantilla custom) ..."
                 nuclei -u http://localhost:8081 \
-                       -t ~/nuclei-custom/wp-search-debug-xss.yaml || true
+                       -t /var/lib/jenkins/nuclei-custom/wp-search-debug-xss.yaml || true
                 """
             }
         }
-
 
         stage('Deploy') {
             steps {
@@ -64,4 +73,3 @@ pipeline {
         }
     }
 }
-
