@@ -37,15 +37,16 @@ pipeline {
         stage('Security scan') {
             steps {
                 sh """
-                echo "Iniciando escaneo Nuclei sobre http://localhost:8081 ..."
+                echo "Escaneo general Nuclei sobre http://localhost:8081 ..."
                 nuclei -u http://localhost:8081 -severity medium,high,critical -silent || true
 
-		echo "Escaneo focalizado sobre search-debug.php (XSS de prueba) ..."
-                nuclei -u "http://localhost:8081/wp-content/themes/cicd-theme/search-debug.php?term={{nuclei}}" \
-                       -tags xss || true
+                echo "Escaneo especifico XSS en search-debug.php (plantilla custom) ..."
+                nuclei -u http://localhost:8081 \
+                       -t ~/nuclei-custom/wp-search-debug-xss.yaml || true
                 """
             }
         }
+
 
         stage('Deploy') {
             steps {
