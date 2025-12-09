@@ -20,7 +20,7 @@ pipeline {
                 sh """
                 cd wp-content/themes/cicd-theme
                 composer install --no-interaction
-                ./vendor/bin/phpstan analyse . || true
+                ./vendor/bin/phpstan analyse . --configuration=phpstan.neon || true
                 """
             }
         }
