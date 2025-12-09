@@ -20,13 +20,11 @@ get_header();
         </a>
     </li>
     <li>
-        <a href="/wp-content/themes/cicd-theme/phpstan-demo-bad.php">
-            Archivo con errores intencionales (PHPStan demo)
+        <a href="/wp-content/themes/cicd-theme/phpstan-demo-fixed.php">
+            Archivo corregido (PHPStan demo)
         </a>
     </li>
 </ul>
 
 <?php
 get_footer();
-?>
-
