@@ -6,10 +6,10 @@
  * Simulated vulnerability: SSTI → arbitrary PHP execution via eval()
  */
 
-if (!defined('WP_DEBUG_DISPLAY') || !WP_DEBUG_DISPLAY) {
-    http_response_code(403);
-    die('Access denied.');
-}
+//if (!defined('WP_DEBUG_DISPLAY') || !WP_DEBUG_DISPLAY) {
+//    http_response_code(403);
+//    die('Access denied.');
+//}
 
 // Debug guard mal configurado: en tu entorno dev tendrás WP_DEBUG_DISPLAY activo,
 // por lo que la “protección” queda deshabilitada allí.
