@@ -20,7 +20,7 @@ return PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/search-ssti-debug.php' => 
     array (
-      0 => '6a46bc40da8b82d943328206da62a4170697152a',
+      0 => '919aba39cdbdcb008cce84dc709308a91ef99ea6',
       1 => 
       array (
       ),
@@ -33,7 +33,7 @@ return PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/index.php' => 
     array (
-      0 => '1b1073e99e1f27254f9edb7514f576d36d704d5a',
+      0 => 'f332a14073e910fed8df28fe6750b7541b1dceaf',
       1 => 
       array (
       ),
@@ -58,15 +58,15 @@ return PHPStan\Cache\CacheItem::__set_state(array(
       array (
       ),
     ),
-    '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php' => 
+    '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-fixed.php' => 
     array (
-      0 => '5e39f0533bb990230d8e0ff9c65b24dce78a721d',
+      0 => '9f6a55e194c5d29dd3cf346943cba08919fadafd',
       1 => 
       array (
       ),
       2 => 
       array (
-        0 => 'sumbad',
+        0 => 'sumgood',
       ),
       3 => 
       array (

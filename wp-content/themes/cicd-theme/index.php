@@ -2,7 +2,7 @@
 /* Template mínimo para validar despliegue CI/CD */
 get_header();
 ?>
-<h1>WordPress CI/CD con Jenkins y Docker</h1>
+<h1>WordPress CI/CD con Jenkins y Docker 2</h1>
 <p>Tema: CICD Theme</p>
 
 <hr>

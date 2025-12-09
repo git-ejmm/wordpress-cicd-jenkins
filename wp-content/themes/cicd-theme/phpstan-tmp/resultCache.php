@@ -119,83 +119,12 @@ return [
     PHPStan\Analyser\Error::__set_state(array(
        'message' => 'Function get_footer not found.',
        'file' => '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/index.php',
-       'line' => 8,
+       'line' => 30,
        'canBeIgnored' => true,
        'filePath' => '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/index.php',
        'traitFilePath' => NULL,
        'tip' => 'Learn more at https://phpstan.org/user-guide/discovering-symbols',
-       'nodeLine' => 8,
-       'nodeType' => 'PhpParser\\Node\\Expr\\FuncCall',
-       'identifier' => 'function.notFound',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-  ),
-  '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php' => 
-  array (
-    0 => 
-    PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Variable $a might not be defined.',
-       'file' => '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php',
-       'line' => 6,
-       'canBeIgnored' => true,
-       'filePath' => '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 6,
-       'nodeType' => 'PhpParser\\Node\\Expr\\Variable',
-       'identifier' => 'variable.undefined',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    1 => 
-    PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Binary operation "+" between int and \'texto\' results in an error.',
-       'file' => '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php',
-       'line' => 10,
-       'canBeIgnored' => true,
-       'filePath' => '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 10,
-       'nodeType' => 'PhpParser\\Node\\Expr\\BinaryOp\\Plus',
-       'identifier' => 'binaryOp.invalid',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    2 => 
-    PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Offset \'no_existe\' does not exist on array{}.',
-       'file' => '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php',
-       'line' => 15,
-       'canBeIgnored' => true,
-       'filePath' => '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 15,
-       'nodeType' => 'PhpParser\\Node\\Expr\\ArrayDimFetch',
-       'identifier' => 'offsetAccess.notFound',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    3 => 
-    PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Function do_something_undefined not found.',
-       'file' => '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php',
-       'line' => 18,
-       'canBeIgnored' => true,
-       'filePath' => '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php',
-       'traitFilePath' => NULL,
-       'tip' => 'Learn more at https://phpstan.org/user-guide/discovering-symbols',
-       'nodeLine' => 18,
+       'nodeLine' => 30,
        'nodeType' => 'PhpParser\\Node\\Expr\\FuncCall',
        'identifier' => 'function.notFound',
        'metadata' => 
@@ -219,22 +148,11 @@ return [
       0 => 'addNumbers',
     ),
   ),
-  '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php' => 
+  '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-fixed.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\FunctionWithoutImpurePointsCollector' => 
     array (
-      0 => 'sumBad',
-    ),
-  ),
-  '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/search-ssti-debug.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\PossiblyPureFuncCallCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 'http_response_code',
-        1 => 10,
-      ),
+      0 => 'sumGood',
     ),
   ),
 ); },
@@ -248,14 +166,14 @@ return [
   ),
   '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/index.php' => 
   array (
-    'fileHash' => '1b1073e99e1f27254f9edb7514f576d36d704d5a',
+    'fileHash' => 'f332a14073e910fed8df28fe6750b7541b1dceaf',
     'dependentFiles' => 
     array (
     ),
   ),
-  '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php' => 
+  '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-fixed.php' => 
   array (
-    'fileHash' => '5e39f0533bb990230d8e0ff9c65b24dce78a721d',
+    'fileHash' => '9f6a55e194c5d29dd3cf346943cba08919fadafd',
     'dependentFiles' => 
     array (
     ),
@@ -269,7 +187,7 @@ return [
   ),
   '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/search-ssti-debug.php' => 
   array (
-    'fileHash' => '6a46bc40da8b82d943328206da62a4170697152a',
+    'fileHash' => '919aba39cdbdcb008cce84dc709308a91ef99ea6',
     'dependentFiles' => 
     array (
     ),
@@ -314,11 +232,11 @@ return [
       ),
     )),
   ),
-  '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-bad.php' => 
+  '/home/ubuntu/wordpress-cicd-jenkins/wp-content/themes/cicd-theme/phpstan-demo-fixed.php' => 
   array (
     0 => 
     PHPStan\Dependency\ExportedNode\ExportedFunctionNode::__set_state(array(
-       'name' => 'sumBad',
+       'name' => 'sumGood',
        'phpDoc' => NULL,
        'byRef' => false,
        'returnType' => 'int',
